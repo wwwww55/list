@@ -1,73 +1,81 @@
 #EXTM3U url-tvg="https://www.open-epg.com/generate/Wgw62xrBdm.xml"
 
-#EXTINF:-1 tvg-chno="1" tvg-id="HBO1.ca" tvg-name="HBO" tvg-logo="" group-title="TV",HBO
-http://rjcf.ofztvxv.top:8080/kang/71267133/1837
+#EXTINF:-1 tvg-chno="1" tvg-id="HBOHDEasternFeed.us" tvg-name="HBO" tvg-logo="" group-title="TV",HBO
+http://rjcf.dofztvxv.top:8080/kang/71267133/1837
 
-#EXTINF:-1 tvg-chno="2" tvg-id="HBO2EasternFeed.us" tvg-name="HBO 2" tvg-logo="" group-title="TV",HBO 2
-http://rjcf.ofztvxv.top:8080/kang/71267133/1837
+#EXTINF:-1 tvg-chno="2" tvg-id="HBOHDPacificFeed.us" tvg-name="HBO W" tvg-logo="" group-title="TV"
+http://rjcf.dofztvxv.top:8080/kang/71267133/1837
 
-#EXTINF:-1 tvg-chno="3" tvg-id="HBOComedyHDEast.us" tvg-name="HBO Comedy" tvg-logo="" group-title="TV",HBO Comedy
-http://rjcf.ofztvxv.top:8080/kang/71267133/1837
+#EXTINF:-1 tvg-chno="3" tvg-id="HBO2EasternFeed.us" tvg-name="HBO 2" tvg-logo="" group-title="TV"
+http://rjcf.dofztvxv.top:8080/kang/71267133/1837
 
-#EXTINF:-1 tvg-chno="4" tvg-id="HBOSignatureEastern.us" tvg-name="HBO Movies" tvg-logo="" group-title="TV",HBO Movies
-http://rjcf.ofztvxv.top:8080/kang/71267133/1837
+#EXTINF:-1 tvg-chno="4" tvg-id="HBO2PacificFeed.us" tvg-name="HBO 2 W" tvg-logo="" group-title="TV"
+http://rjcf.dofztvxv.top:8080/kang/71267133/1837
 
-#EXTINF:-1 tvg-chno="5" tvg-id="HBOZone.us" tvg-name="HBO Zone" tvg-logo="" group-title="TV",ACC Network
-http://rjcf.ofztvxv.top:8080/kang/71267133/1837
+#EXTINF:-1 tvg-chno="5" tvg-id="HBOComedyHDEast.us" tvg-name="HBO Comedy" tvg-logo="" group-title="TV",ACC Network
+http://rjcf.dofztvxv.top:8080/kang/71267133/1837
 
-#EXTINF:-1 tvg-chno="1" tvg-id="MGMPlusHDEast.us" tvg-name="MGM+" tvg-logo="" group-title="TV",MGM
-http://rjcf.ofztvxv.top:8080/kang/71267133/1837
+#EXTINF:-1 tvg-chno="6" tvg-id="HBOComedyHDPacific.us" tvg-name="HBO Comedy W" tvg-logo="" group-title="TV"
+http://rjcf.dofztvxv.top:8080/kang/71267133/1837
 
-#EXTINF:-1 tvg-chno="2" tvg-id="MGMPlusHDEast.us" tvg-name="MGM" tvg-logo="" group-title="TV",MGM
-http://rjcf.ofztvxv.top:8080/kang/71267133/1837
+#EXTINF:-1 tvg-chno="7" tvg-id="HBOSignatureEastern.us" tvg-name="HBO Drama" tvg-logo="" group-title="TV"
+http://rjcf.dofztvxv.top:8080/kang/71267133/1837
 
-#EXTINF:-1 tvg-chno="3" tvg-id="HBOComedyHDEast.us" tvg-name="HBO Comedy" tvg-logo="" group-title="TV",HBO Comedy
-http://rjcf.ofztvxv.top:8080/kang/71267133/1837
+#EXTINF:-1 tvg-chno="8" tvg-id="HBOSignaturePacific.us" tvg-name="HBO Drama W" tvg-logo="" group-title="TV"
+http://rjcf.dofztvxv.top:8080/kang/71267133/1837
 
-#EXTINF:-1 tvg-chno="4" tvg-id="HBOSignatureEastern.us" tvg-name="HBO Movies" tvg-logo="" group-title="TV",HBO Movies
-http://rjcf.ofztvxv.top:8080/kang/71267133/1837
+#EXTINF:-1 tvg-chno="9" tvg-id="HBOZoneHDEast.us" tvg-name="HBO Movies" tvg-logo="" group-title="TV"
+http://rjcf.dofztvxv.top:8080/kang/71267133/1837
 
-#EXTINF:-1 tvg-chno="5" tvg-id="HBOZone.us" tvg-name="HBO Zone" tvg-logo="" group-title="TV",ACC Network
-http://rjcf.ofztvxv.top:8080/kang/71267133/1837
-#EXTINF:-1 tvg-chno="1" tvg-id="HBO1.ca" tvg-name="HBO" tvg-logo="" group-title="TV",HBO
-http://rjcf.ofztvxv.top:8080/kang/71267133/1837
+#EXTINF:-1 tvg-chno="10" tvg-id="HBOZoneHDPacific.us" tvg-name="HBO Movies W" tvg-logo="" group-title="TV",ACC Network
+http://rjcf.dofztvxv.top:8080/kang/71267133/1837
 
-#EXTINF:-1 tvg-chno="2" tvg-id="HBO2EasternFeed.us" tvg-name="HBO 2" tvg-logo="" group-title="TV",HBO 2
-http://rjcf.ofztvxv.top:8080/kang/71267133/1837
+#EXTINF:-1 tvg-chno="11" tvg-id="CinemaxEasternFeed.us" tvg-name="Cinemax" tvg-logo="" group-title="TV"
+http://rjcf.dofztvxv.top:8080/kang/71267133/1837
 
-#EXTINF:-1 tvg-chno="3" tvg-id="HBOComedyHDEast.us" tvg-name="HBO Comedy" tvg-logo="" group-title="TV",HBO Comedy
-http://rjcf.ofztvxv.top:8080/kang/71267133/1837
+#EXTINF:-1 tvg-chno="12" tvg-id="CinemaxPacificFeed.us" tvg-name="Cinemax W" tvg-logo="" group-title="TV"
+http://rjcf.dofztvxv.top:8080/kang/71267133/1837
 
-#EXTINF:-1 tvg-chno="4" tvg-id="HBOSignatureEastern.us" tvg-name="HBO Movies" tvg-logo="" group-title="TV",HBO Movies
-http://rjcf.ofztvxv.top:8080/kang/71267133/1837
+#EXTINF:-1 tvg-chno="13" tvg-id="CinemaxHits.us" tvg-name="Cinemax 2" tvg-logo="" group-title="TV"
+http://rjcf.dofztvxv.top:8080/kang/71267133/1837
 
-#EXTINF:-1 tvg-chno="5" tvg-id="HBOZone.us" tvg-name="HBO Zone" tvg-logo="" group-title="TV",ACC Network
-http://rjcf.ofztvxv.top:8080/kang/71267133/1837
-#EXTINF:-1 tvg-chno="1" tvg-id="HBO1.ca" tvg-name="HBO" tvg-logo="" group-title="TV",HBO
-http://rjcf.ofztvxv.top:8080/kang/71267133/1837
+#EXTINF:-1 tvg-chno="14" tvg-id="CinemaxHitsWest.us" tvg-name="Cinemax 2 W" tvg-logo="" group-title="TV"
+http://rjcf.dofztvxv.top:8080/kang/71267133/1837
 
-#EXTINF:-1 tvg-chno="2" tvg-id="HBO2EasternFeed.us" tvg-name="HBO 2" tvg-logo="" group-title="TV",HBO 2
-http://rjcf.ofztvxv.top:8080/kang/71267133/1837
+#EXTINF:-1 tvg-chno="15" tvg-id="CinemaxAction.us" tvg-name="Cinemax Action" tvg-logo="" group-title="TV"
+http://rjcf.dofztvxv.top:8080/kang/71267133/1837
 
-#EXTINF:-1 tvg-chno="3" tvg-id="HBOComedyHDEast.us" tvg-name="HBO Comedy" tvg-logo="" group-title="TV",HBO Comedy
-http://rjcf.ofztvxv.top:8080/kang/71267133/1837
+#EXTINF:-1 tvg-chno="16" tvg-id="CinemaxActionWest.us" tvg-name="Cinemax Action W" tvg-logo="" group-title="TV"
+http://rjcf.dofztvxv.top:8080/kang/71267133/1837
 
-#EXTINF:-1 tvg-chno="4" tvg-id="HBOSignatureEastern.us" tvg-name="HBO Movies" tvg-logo="" group-title="TV",HBO Movies
-http://rjcf.ofztvxv.top:8080/kang/71267133/1837
+#EXTINF:-1 tvg-chno="17" tvg-id="CinemaxClassicsWest.us" tvg-name="Cinemax Classics" tvg-logo="" group-title="TV"
+http://rjcf.dofztvxv.top:8080/kang/71267133/1837
 
-#EXTINF:-1 tvg-chno="5" tvg-id="HBOZone.us" tvg-name="HBO Zone" tvg-logo="" group-title="TV",ACC Network
-http://rjcf.ofztvxv.top:8080/kang/71267133/1837
-#EXTINF:-1 tvg-chno="1" tvg-id="HBO1.ca" tvg-name="HBO" tvg-logo="" group-title="TV",HBO
-http://rjcf.ofztvxv.top:8080/kang/71267133/1837
+#EXTINF:-1 tvg-chno="18" tvg-id="MGMPlusHDEast.us" tvg-name="MGM+" tvg-logo="" group-title="TV"
+http://rjcf.dofztvxv.top:8080/kang/71267133/1837
 
-#EXTINF:-1 tvg-chno="2" tvg-id="HBO2EasternFeed.us" tvg-name="HBO 2" tvg-logo="" group-title="TV",HBO 2
-http://rjcf.ofztvxv.top:8080/kang/71267133/1837
+#EXTINF:-1 tvg-chno="19" tvg-id="MGMPlusDriveIn.us" tvg-name="MGM Drive-in" tvg-logo="" group-title="TV"
+http://rjcf.dofztvxv.top:8080/kang/71267133/1837
 
-#EXTINF:-1 tvg-chno="3" tvg-id="HBOComedyHDEast.us" tvg-name="HBO Comedy" tvg-logo="" group-title="TV",HBO Comedy
-http://rjcf.ofztvxv.top:8080/kang/71267133/1837
+#EXTINF:-1 tvg-chno="20" tvg-id="MGMPlusHitsEast.us" tvg-name="MGM Hits" tvg-logo="" group-title="TV"
+http://rjcf.dofztvxv.top:8080/kang/71267133/1837
 
-#EXTINF:-1 tvg-chno="4" tvg-id="HBOSignatureEastern.us" tvg-name="HBO Movies" tvg-logo="" group-title="TV",HBO Movies
-http://rjcf.ofztvxv.top:8080/kang/71267133/1837
+#EXTINF:-1 tvg-chno="21" tvg-id="MGMPlusMarquee.us" tvg-name="MGM Marquee" tvg-logo="" group-title="TV"
+http://rjcf.dofztdvxv.top:8080/kang/71267133/1837
 
-#EXTINF:-1 tvg-chno="5" tvg-id="HBOZone.us" tvg-name="HBO Zone" tvg-logo="" group-title="TV",ACC Network
+
+
+#EXTINF:-1 tvg-chno="31" tvg-id="HBO2EasternFeed.us" tvg-name="Showtime" tvg-logo="" group-title="TV",Showtime
+http://rjcf.dofztvxv.top:8080/kang/71267133/1837
+
+#EXTINF:-1 tvg-chno="32" tvg-id="HBOComedyHDEast.us" tvg-name="Showtime" tvg-logo="" group-title="TV",HBO Comedy
+http://rjcf.dofztvxv.top:8080/kang/71267133/1837
+
+#EXTINF:-1 tvg-chno="33" tvg-id="HBOSignatureEastern.us" tvg-name="Showtime" tvg-logo="" group-title="TV",HBO Movies
+http://rjcf.dofztvxv.top:8080/kang/71267133/1837
+
+#EXTINF:-1 tvg-chno="34" tvg-id="HBOZone.us" tvg-name="Showtime" tvg-logo="" group-title="TV",ACC Network
+http://rjcf.dofztvxv.top:8080/kang/71267133/1837
+
+#EXTINF:-1 tvg-chno="34" tvg-id="HBOZone.us" tvg-name="Showtime" tvg-logo="" group-title="TV",ACC Network
 http://rjcf.ofztvxv.top:8080/kang/71267133/1837
