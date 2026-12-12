@@ -36,14 +36,15 @@ http://rjcf.dofztvxv.top:8080/kang/71267133/1837
 #EXTINF:-1 tvg-chno="12" tvg-id="CinemaxPacificFeed.us" tvg-name="Cinemax W" tvg-logo="" group-title="TV",Cinemax W
 http://rjcf.dofztvxv.top:8080/kang/71267133/1837
 
-#EXTINF:-1 tvg-chno="13" tvg-id="CinemaxHits.us" tvg-name="Cinemax 2" tvg-logo="" group-title="TV",Cinemax 2
+#EXTINF:-1 tvg-chno="13" tvg-id="CinemaxAction.us" tvg-name="Cinemax Action" tvg-logo="" group-title="TV",Cinemax Action
 http://rjcf.dofztvxv.top:8080/kang/71267133/1837
 
-#EXTINF:-1 tvg-chno="14" tvg-id="CinemaxHitsWest.us" tvg-name="Cinemax 2 W" tvg-logo="" group-title="TV",Cinemax 2 W
+#EXTINF:-1 tvg-chno="14" tvg-id="CinemaxHits.us" tvg-name="Cinemax 2" tvg-logo="" group-title="TV",Cinemax 2
 http://rjcf.dofztvxv.top:8080/kang/71267133/1837
 
-#EXTINF:-1 tvg-chno="15" tvg-id="CinemaxAction.us" tvg-name="Cinemax Action" tvg-logo="" group-title="TV",Cinemax Action
+#EXTINF:-1 tvg-chno="15" tvg-id="CinemaxHitsWest.us" tvg-name="Cinemax 2 W" tvg-logo="" group-title="TV",Cinemax 2 W
 http://rjcf.dofztvxv.top:8080/kang/71267133/1837
+
 
 #EXTINF:-1 tvg-chno="17" tvg-id="CinemaxClassicsWest.us" tvg-name="Cinemax Classics" tvg-logo="" group-title="TV",Cinemax Classics
 http://rjcf.dofztvxv.top:8080/kang/71267133/1837
